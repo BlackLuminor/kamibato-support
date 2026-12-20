@@ -1,0 +1,24 @@
+:root { --ink: #2a2320; --accent: #b5372a; --muted: #66758a; --card: #ffffff; --soft: #f5ede3; --line: #e6dccf; --bg: #faf6f0; color: var(--ink); background: var(--bg); font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif; line-height: 1.7; }
+@media (prefers-color-scheme: dark) { :root { --ink: #e6ecf5; --accent: #f0a090; --muted: #9aa8bb; --card: #1b2230; --soft: #182131; --line: #2c3647; --bg: #11161f; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); }
+a { color: inherit; }
+.page { margin: 0 auto; max-width: 720px; padding: 56px 24px 42px; }
+.brand { color: var(--accent); font-size: 18px; font-weight: 800; letter-spacing: .08em; text-decoration: none; }
+.eyebrow { color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .14em; margin: 58px 0 8px; }
+h1 { font-size: clamp(30px, 8vw, 46px); letter-spacing: -.03em; line-height: 1.25; margin: 0; }
+.lead { color: var(--muted); font-size: 16px; margin: 24px 0 34px; max-width: 600px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 22px; margin-top: 16px; padding: 25px; }
+.card.muted { background: var(--soft); border-color: transparent; }
+h2 { color: var(--accent); font-size: 19px; line-height: 1.4; margin: 0 0 10px; }
+h3 { font-size: 16px; margin: 18px 0 6px; }
+p, li { margin: 0 0 12px; }
+ul, ol { padding-left: 1.3em; margin: 0 0 12px; }
+.button { background: #b5372a; border-radius: 13px; color: #fff; display: inline-block; font-weight: 800; margin: 7px 0 15px; padding: 12px 18px; text-decoration: none; }
+.text-link { color: var(--accent); font-weight: 800; text-decoration: none; }
+.note, .updated { color: var(--muted); font-size: 13px; margin-bottom: 0; }
+.policy { max-width: 760px; }
+.policy h1 { font-size: clamp(30px, 7vw, 42px); }
+.policy section { border-top: 1px solid var(--line); margin-top: 29px; padding-top: 25px; }
+footer { color: var(--muted); font-size: 12px; margin-top: 44px; }
+@media (max-width: 480px) { .page { padding-top: 36px; } .eyebrow { margin-top: 42px; } .card { padding: 21px; } }
